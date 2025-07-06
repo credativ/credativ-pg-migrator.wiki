@@ -15,7 +15,7 @@ SQLLEN Size........: 8
 SQLSETPOSIROW Size.: 8
 ```
 
-- configure FreeTDS to connecto to Sybase ASE - add into both files (DRIVERS, SYSTEM DATA SOURCES):
+- configure FreeTDS to connect to Sybase ASE - add into both files (DRIVERS, SYSTEM DATA SOURCES):
 ```
 [FreeTDS]
 Description=TDS driver (Sybase/MS SQL)
