@@ -24,3 +24,10 @@ CPTimeout=
 CPReuse=
 UsageCount=2
 ```
+
+- configure in config file:
+```
+  connectivity: "odbc"
+  odbc:
+    driver: 'FreeTDS'
+```
