@@ -1,6 +1,7 @@
 # ODBC
 
-- install FreeTDS and unixODBC
+- python library pyodbc
+- Linux libraries FreeTDS and unixODBC
 - find which files are being used by ODBC - use `odbcinst -j`
 - typical output:
 ```
